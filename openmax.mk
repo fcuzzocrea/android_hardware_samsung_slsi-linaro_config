@@ -238,3 +238,7 @@ endif
 ifeq ($(BOARD_USE_FLEXIBLE_P010), true)
 $(call soong_config_set,openmax,USE_FLEXIBLE_P010,true)
 endif
+
+ifeq ($(BOARD_USE_DEFFERING_WORK_QUEUE), true)
+$(call soong_config_set,openmax,USE_DEFFERING_WORK_QUEUE,true)
+endif
